@@ -1,0 +1,42 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #ffeef2; /* Light pink background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+}
+
+h1 {
+    color: #e63946; /* A romantic red */
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 20px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#yesBtn {
+    background-color: #a8dadc; /* Soft teal */
+    color: #1d3557;
+}
+
+#noBtn {
+    background-color: #f4a261; /* Warm orange */
+    color: #264653;
+}
+
+button:hover {
+    opacity: 0.8;
+}
